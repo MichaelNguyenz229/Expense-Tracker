@@ -1,0 +1,15 @@
+# Ignore sensitive Google Cloud/Clasp credentials
+.clasprc.json
+.clasp.json
+
+# Ignore Node.js dependencies
+node_modules/
+package-lock.json
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# If you create a file for your Gemini API key, ignore it here
+config.js
+keys.json

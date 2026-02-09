@@ -1,0 +1,16 @@
+# Ignore everything by default
+**/**
+
+# Allow the actual script files
+!appsscript.json
+!**/*.js
+!**/*.gs
+!**/*.html
+
+# Ignore node_modules and other local dev junk
+node_modules/**
+package.json
+package-lock.json
+.gitignore
+.clasp.json
+README.md
